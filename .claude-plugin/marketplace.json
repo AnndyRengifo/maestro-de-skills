@@ -1,0 +1,15 @@
+{
+  "name": "maestro-de-skills",
+  "owner": {
+    "name": "AnndyRengifo"
+  },
+  "description": "Orquestador de skills en español para Claude Code y Claude.",
+  "plugins": [
+    {
+      "name": "maestro-de-skills",
+      "source": "./plugins/maestro-de-skills",
+      "description": "Orquestador total: elige skills, conectores y agentes y reparte el trabajo por niveles de modelo.",
+      "version": "4.0.0"
+    }
+  ]
+}

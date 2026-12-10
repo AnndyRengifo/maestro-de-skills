@@ -1,0 +1,14 @@
+{
+  "name": "maestro-de-skills",
+  "version": "4.0.0",
+  "description": "Orquestador total para Claude: analiza cada petición, elige solo las skills, conectores y agentes que hacen falta y reparte el trabajo por niveles de modelo (haiku/sonnet/opus). Incluye puerta de estilo para video y 3 agentes propios.",
+  "keywords": [
+    "orquestador",
+    "skills",
+    "agentes",
+    "router",
+    "español",
+    "video"
+  ],
+  "license": "MIT"
+}
